@@ -32,3 +32,11 @@
 - Implementation choice: group project-common editorial/visual guidance once and link from both brands; keep brand-specific refinements local. Audience entries remain hypotheses; illustrative calibration text is not a golden example or verified clinical event. No official palette/font, credentials or analytics invented.
 - Phase 01 baseline documented; real examples and creator validation OPEN. No live posting or private asset ingestion. No unresolved findings closed by documentation alone.
 - Next: Phase 02 — Roles & Skill Library discussion.
+
+## DEC-004 — Phase 02 Role and Skill baseline
+- Status: APPROVED
+- Owner approved Phase 02 proposals including professional research, acquisition, benchmarking, maturity and Skill Engineer; requested Git update and Phase 03 discussion.
+- Approved architecture: eight content roles + RP-09 Skill Engineer, eight skill families, domain specialization, portable SKILL.md, research before build and validate before promote.
+- Canonical: [Role Standard](../core/rules/role-standard.md), [Skill Standard](../core/rules/skill-standard.md), [registry](../shared/skills/README.md), [Phase 02 acceptance](phase-02.md).
+- Implementation choice: 11 focused initial skills, sourced original methods rather than vendoring third-party files; maturity separates defined/researched from validated. Initial sources not exhaustive. No L3/L4 or actual creator benchmarks claimed. All open research/calibration carried forward.
+- Next: Phase 03 — Content Engine & Calibration discussion. No runtime, new branch policy, scheduling or publication authorization.

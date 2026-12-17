@@ -1,0 +1,18 @@
+# Skill registry — initial library
+Eight families; maturity here is canonical. L2 means initial relevant source research, not full professional coverage or proven performance. All skills require [Skill Standard](../../core/rules/skill-standard.md), scoped knowledge and hard gates. Load only skills needed.
+
+| Family | Skill | Level | Research sources |
+|---|---|---|---|
+| research | [content-research](research/content-research/SKILL.md) | L2 | R1, R2, R3 |
+| research | [medical-research](research/medical-research/SKILL.md) | L1 | Pending deeper professional research |
+| ideation | [idea-development](ideation/idea-development/SKILL.md) | L2 | R1 |
+| copywriting | [content-writing](copywriting/content-writing/SKILL.md) | L2 | R1, R4, R5 |
+| copywriting | [editorial-refinement](copywriting/editorial-refinement/SKILL.md) | L2 | R4 |
+| visual | [visual-design](visual/visual-design/SKILL.md) | L2 | R6 |
+| visual | [precision-image-editing](visual/precision-image-editing/SKILL.md) | L1 | Pending deeper professional research |
+| video | [short-form-video](video/short-form-video/SKILL.md) | L2 | R7 |
+| strategy | [channel-development](strategy/channel-development/SKILL.md) | L2 | R1 |
+| review | [content-review](review/content-review/SKILL.md) | L2 | R5, R6 |
+| analytics | [content-analytics](analytics/content-analytics/SKILL.md) | L2 | R7, R2 |
+
+[Source & acquisition register](sources.md) · [Benchmark protocol](benchmark.md). No L3/L4 claims; creator trials and held-out comparisons pending. Add focused techniques or references when evidence/complexity warrants; do not equate family list with number of files. Native auto-discovery is runtime-dependent. No external skills installed or executable scripts imported.

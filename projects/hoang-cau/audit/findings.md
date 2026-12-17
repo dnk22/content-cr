@@ -25,3 +25,6 @@ Current authority: [six-phase roadmap](../../../docs/roadmap.md). Historical pac
 
 ## Phase 01 remediation progress (DEC-003)
 F-01, F-05 and F-07: initial channel/editorial/visual documentation added; calibration and verified assets pending. F-06 and F-14: baseline medical evidence/rights/privacy safeguards documented; detailed research/review/asset operations remain pending. See [project index](../project.md) and [Phase 01 acceptance](../../../docs/phase-01.md). No finding closed; all 14 remain OPEN.
+
+## Phase 02 progress (DEC-004)
+F-04 and F-11: format skills and roles documented; orchestration/handoff and practical validation pending. F-06 and F-13: defined medical research and content review skills; deeper domain research and prepublication engine gates remain open. See [Phase 02 acceptance](../../../docs/phase-02.md). All 14 findings remain OPEN.

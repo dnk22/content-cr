@@ -25,3 +25,6 @@ harness/ (context/contracts/permissions), roles/, workflows/ (execution/routing)
 
 ## Knowledge governance
 [Knowledge Standard](rules/knowledge-standard.md) defines types, status, scope, evidence, references and feedback maintenance.
+
+## Role and skill governance
+[Role Standard](rules/role-standard.md), [Role registry](roles/README.md), [Skill Standard](rules/skill-standard.md). Roles are responsibilities; no required agent count.
