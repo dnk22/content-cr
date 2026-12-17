@@ -28,3 +28,6 @@ F-01, F-05 and F-07: initial channel/editorial/visual documentation added; calib
 
 ## Phase 02 progress (DEC-004)
 F-04 and F-11: format skills and roles documented; orchestration/handoff and practical validation pending. F-06 and F-13: defined medical research and content review skills; deeper domain research and prepublication engine gates remain open. See [Phase 02 acceptance](../../../docs/phase-02.md). All 14 findings remain OPEN.
+
+## Phase 03–05 progress (DEC-005–007)
+F-03/F-04/F-09/F-11/F-13: intent routing, reference workflows, lifecycle, handoff and review gates documented. F-02/F-08/F-10/F-12: taxonomy, channel growth, content records and asset metadata protocols documented. F-06/F-14: domain/rights gates integrated; actual evidence and authorization checks remain necessary. All 14 remain OPEN pending real remediation acceptance. [Phase 03](../../../docs/phase-03.md) · [Phase 04](../../../docs/phase-04.md) · [Phase 05](../../../docs/phase-05.md).

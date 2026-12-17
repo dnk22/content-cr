@@ -12,7 +12,8 @@
 - [Editorial baseline](knowledge/editorial-baseline.md)
 - [Visual baseline](knowledge/visual-baseline.md)
 - [Medical safeguards](../../shared/knowledge/medical/source-guidelines.md)
-- [Feedback/calibration](feedback/README.md)
+- [Feedback](feedback/README.md) and [calibration plan](calibration/README.md)
+- [Channel growth starting point](strategy/README.md)
 - [Historical audit](audit/AUD-01.md) and [findings](audit/findings.md)
 - [Roadmap](../../docs/roadmap.md), [core safeguards](../../core/README.md)
 

@@ -1,0 +1,4 @@
+# Learning promotion
+Approved baseline DEC-005. 
+Task-local → fix only. Explicit ongoing preference → correct brand/channel/project knowledge after owner authorization; candidate inference needs confirmation. Generalizable professional method → shared skill after scope, source, rights and comparison checks; follow [Skill Standard](../rules/skill-standard.md). System mechanism → Core change after approval and regression review. Never promote one brand's style to global rule. 
+Use [Knowledge Standard](../rules/knowledge-standard.md) types/statuses. Preserve prior records and provenance; change canonical source once and update linked index. If explicit owner directive establishes a durable rule, no redundant approval needed; don't interpret generic feedback as blanket authority. Validate on a new task. Maintain open findings and maturity honestly. 

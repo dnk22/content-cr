@@ -8,6 +8,7 @@
 5. Khi thay đổi quy chuẩn, kiểm tra [Decision Log](docs/decisions.md) và findings của project liên quan.
 
 ## Execution
+- Follow [document-driven engine](core/workflows/README.md) for relevant task routing, contract, review, revision and learning. Use the simplest route; do not bypass mandatory gates.
 - Creator-first: giao tiếp tự nhiên; không bắt người dùng đi qua biểu mẫu hay nhiều gate không cần thiết.
 - Nạp context theo nhu cầu; project isolation bắt buộc. Không dùng dữ liệu brand/project khác nếu không có quyền và lý do.
 - Tách hard constraints khỏi preference; yêu cầu hiện tại có thể thay đổi mặc định nhưng không vượt giới hạn an toàn, xác thực, bảo mật và quyền hạn.
@@ -19,4 +20,4 @@
 - Repository public: chỉ lưu public-safe material; phân tách thư mục không cấp quyền truy cập. Không đưa dữ liệu nhạy cảm lên Git, kể cả tạm thời.
 
 ## Current phase
-Phase 00 APPROVED; Phase 01 APPROVED / DOCUMENTED (calibration OPEN; xem [acceptance](docs/phase-01.md)); Phase 02 APPROVED / BASELINE DOCUMENTED (research & validation OPEN; xem [acceptance](docs/phase-02.md)); Phase 03 NEXT. Không coi candidate examples là golden examples hoặc giả thuyết audience là dữ liệu đã xác minh. Không coi các đề xuất lịch sử AUD-01 (GOV/WF/RP...) là roadmap hiện hành. Không tự triển khai các phase chưa chốt chi tiết. Không có lịch tự động, branching convention mới, hay runtime được phê duyệt. Khi cập nhật tài liệu: giữ một canonical source, ghi quyết định và đồng bộ roadmap/findings.
+Phases 00–04 approved and baseline documented; real research, creator calibration, channel data and operational validation remain open. Phase 05 approved direction, optional and deferred. See [roadmap](docs/roadmap.md) and acceptance documents. Do not claim validated maturity, real outcomes, publication permission or runtime from documentation. Historical AUD-01 package IDs are not current route/role IDs. Use actual project/brand knowledge; candidate examples and audience hypotheses are not verified facts. No new branching convention, automatic schedule or app implementation authorized. Keep canonical docs, decisions and findings consistent.

@@ -1,0 +1,4 @@
+# Phase 04 — Channel Growth & Operations
+DEC-006 approved baseline. Reusable [channel growth protocol](../core/operations/channel-growth.md), [content operations](../core/operations/content-operations.md), research/channel/content/analytics templates and [Hoàng Cầu starting point](../projects/hoang-cau/strategy/README.md) documented. 
+Actual audience/competitor/trend research, channel diagnosis, priorities, calendar, content bank records, rights-cleared asset inventory and performance experiments remain OPEN; execute when requested with available evidence and permissions. No fabricated analytics or automatic publishing. No new tickets required for every post. 
+Acceptance: method and reusable templates DOCUMENTED; real strategy, operational data, publishing and learning from measured outcomes OPEN.

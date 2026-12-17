@@ -22,3 +22,6 @@ Promote lessons from projects only after scope/generalizability and permission c
 
 ## Phase 02
 [Skill registry](skills/README.md) · [Skill Standard](../core/rules/skill-standard.md) · [Research sources](skills/sources.md) · [Benchmark](skills/benchmark.md).
+
+## Operations templates
+[Content record](templates/content-record.md), [Research brief](templates/research-brief.md), [Channel plan](templates/channel-plan.md), [Analytics review](templates/analytics-review.md). Use when helpful; no mandatory forms for ad-hoc work.

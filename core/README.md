@@ -20,8 +20,8 @@ Canonical core principles (Phase 00 approved). [Architecture](../docs/architectu
 ## Hard boundaries
 Privacy, authorization, intellectual property, authenticity and domain safety cannot be overridden by preferences. Use tools appropriate to preservation constraints; if exact identity/text preservation cannot be assured, disclose limitation. No external publish/schedule without explicit authority and applicable review. Medical high-risk claims require authorized human clinical sign-off before publication; no patient assets without verified rights. A public repo is not a secure asset store.
 
-## Planned modules
-harness/ (context/contracts/permissions), roles/, workflows/ (execution/routing), evaluation/, learning/, rules/. Create real documents during relevant phases, not placeholders or invented runtime features. No multi-agent or CI requirement for ordinary content work.
+## Operating modules
+[Engine entrypoint](workflows/README.md) links harness, workflows, evaluation and learning. [Content operations](operations/content-operations.md) and [channel growth](operations/channel-growth.md) govern managed work. Document-driven baseline only; no multi-agent or CI requirement for ordinary content work.
 
 ## Knowledge governance
 [Knowledge Standard](rules/knowledge-standard.md) defines types, status, scope, evidence, references and feedback maintenance.

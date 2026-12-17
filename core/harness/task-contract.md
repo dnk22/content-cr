@@ -1,0 +1,6 @@
+# Lightweight task contract
+Approved baseline DEC-005. Derive from natural request; do not require a form. Only ask if missing information changes material outcome or safety. 
+Minimum: project/brand/channel if relevant, intent(s), objective, artifact/format, supplied inputs, evidence/rights needs, scope, change/preserve constraints, expected output and applicable acceptance checks. Record assumptions when consequential. For a compound request sequence dependent outputs.
+Scope: LOCAL (specific region/paragraph), REFINEMENT (presentation changes while preserving meaning), REDEVELOPMENT (new angle/structure, retain verified facts and hard locks). Default to narrowest scope consistent with instruction. Explicit task can override preference, not mandatory gates. Reuse prior approved elements and original assets. Ask if locks conflict.
+Example: revise Facebook ending → LOCAL; change ending only; preserve exact opening/body and verified facts; return full revised copy; compare untouched spans. Medical claims still require appropriate evidence and publication approval.
+Ad-hoc work: contract may be implicit in conversation; no Git record needed. Managed work: record in [content operations](../operations/content-operations.md). 

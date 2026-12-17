@@ -40,3 +40,15 @@
 - Canonical: [Role Standard](../core/rules/role-standard.md), [Skill Standard](../core/rules/skill-standard.md), [registry](../shared/skills/README.md), [Phase 02 acceptance](phase-02.md).
 - Implementation choice: 11 focused initial skills, sourced original methods rather than vendoring third-party files; maturity separates defined/researched from validated. Initial sources not exhaustive. No L3/L4 or actual creator benchmarks claimed. All open research/calibration carried forward.
 - Next: Phase 03 — Content Engine & Calibration discussion. No runtime, new branch policy, scheduling or publication authorization.
+
+## DEC-005 — Phase 03 document-driven engine
+- APPROVED by owner: all remaining phase proposals; improve gradually in use.
+- Context levels, intent routing, task contracts, eight reference workflows, Quick/Standard/Deep profiles, bounded execution loop, mandatory gates, preserve-by-default revision, scoped learning, light content states, A/B/C/D calibration.
+- [Acceptance](phase-03.md). Documented protocols only; real creator validation and cross-project transfer open.
+## DEC-006 — Phase 04 channel growth and operations
+- APPROVED direction and reusable baseline: research, taxonomy, strategy, pillars/series, idea/content records, asset rights, calendar, measurement and feedback.
+- [Acceptance](phase-04.md). Actual research, channel data, strategies, calendar and results remain open. No private data or actual channel action.
+## DEC-007 — Phase 05 optional app
+- APPROVED direction; implementation deferred. [Scope and decision criteria](phase-05.md).
+- Implementation choice: one fast-forward documentation commit on main; no runtime, platform/stack decision, new branch policy, app code, external publication or automated schedule. Preserve all 14 open findings and earlier calibration gaps.
+- Next: creator questions and real content use, improve iteratively.

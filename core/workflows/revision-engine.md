@@ -1,0 +1,5 @@
+# Revision engine — Preserve by Default
+Approved baseline DEC-005. Latest accepted artifact is baseline, not disposable text. Identify requested changes and preserve all unrelated portions by default.
+LOCAL: change only target span/region; retain text outside it verbatim where feasible. REFINEMENT: adjust tone/length/craft while keeping angle, meaning, verified facts and locked elements. REDEVELOPMENT: new structure/angle only when requested, preserve factual and mandatory constraints.
+For text, compare original and revised locks, caveats, exact phrases and facts. Return complete revised artifact when appropriate. For image use [shared editing contract](../../shared/tools/image-editing-contract.md), source/output comparisons and suitable tool. Sharpen/color ≠ redraw; redesign ≠ permission to change text or face. If preservation cannot be verified, say so; don't silently substitute. 
+If source includes factual/safety issue outside scope, flag it and prevent affected publication; don't silently alter approved meaning. Keep original accessible where authorized. Use editorial-refinement or precision-image-editing; no need to regenerate entire artifact.
