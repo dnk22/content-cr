@@ -11,3 +11,5 @@ Approved baseline DEC-005. Separate mandatory gates from creative quality. Evalu
 | Strategy | audience fit, differentiation, feasibility, measurement |
 Reviewer gives location, observed issue, impact, scoped correction; prioritize blockers then substantive defects then preferences. PASS means no issue found within checked scope, not absolute excellence. REFINE and BLOCKED follow [gates](quality-gates.md). State self-review versus independent review truthfully. Creator decides taste; clinical approver decides clinical sign-off. No invented comparisons or claims of acceptance. 
 Use [benchmark protocol](../../shared/skills/benchmark.md) for skill validation; evaluation of one task does not promote skill maturity.
+
+Use the [evidence-based verification methods](quality-gates.md) for concrete checks and distinguish qualitative judgments from measured results. Do not present self-reviewed brand fit as creator acceptance.

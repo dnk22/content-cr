@@ -47,3 +47,6 @@ Initialize project → onboard brands → select shared capabilities → add dom
 
 ## 8. Design principles
 Canonical principles: [Core](../core/README.md). Current roadmap: [Six phases](roadmap.md). Detailed schemas, tool adapters, skills, role contracts, rubrics, escalation, and app design belong to their respective phases; do not assume they have passed acceptance.
+
+## 9. Pointer-first harness refinement
+DEC-009 approves HE-01–04: [AGENTS.md](../AGENTS.md) as a navigation map, [context loading](../core/harness/context-loading.md) with explicit mandatory and conditional reads, [evidence-based verification](../core/evaluation/quality-gates.md), [conditional execution traces](../core/harness/execution-trace.md), and [Harness maintenance](../core/harness/maintenance.md). These refine the existing document-driven architecture, not a new runtime or phase. Operational benefit remains to be calibrated; no changes to role/skill maturity, publication authority or domain gates.

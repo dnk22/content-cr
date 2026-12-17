@@ -28,3 +28,6 @@ Privacy, authorization, intellectual property, authenticity and domain safety ca
 
 ## Role and skill governance
 [Role Standard](rules/role-standard.md), [Role registry](roles/README.md), [Skill Standard](rules/skill-standard.md). Roles are responsibilities; no required agent count.
+
+## Harness governance
+[Context loading](harness/context-loading.md) defines mandatory and conditional reads; [Harness maintenance](harness/maintenance.md) governs evidence-based simplification. [Execution traces](harness/execution-trace.md) are conditional, not routine paperwork. Use canonical guidance; never invent evidence or bypass applicable gates. Updates to standards require appropriate approval. Historical proposals do not establish current authority.

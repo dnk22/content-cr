@@ -59,3 +59,13 @@
 - Owner directive: use English for the repository because agents are its primary readers.
 - Canonical policy: [AGENTS.md](../AGENTS.md). All agent-facing instructions, system documentation, and explanatory knowledge use English. Preserve exact original-language brand names, vocabulary, quotations, source excerpts, examples, and content outputs where necessary.
 - Implementation: translate remaining Vietnamese instructional prose and brand descriptors without changing existing rules, status, permissions, or scope. Keep Vietnamese audience-facing copy and lexical evidence intact. No bilingual duplication, runtime change, or maturity promotion.
+
+## DEC-009 — Pointer-first harness refinement
+- Date: 2026-12-17
+- Status: APPROVED
+- Owner approved HE-01–04 following the review of AGENTS.md against the Harness–Loop–Graph pattern discussed from [Mori's article](https://x.com/0xjmori/status/2131733742292963674).
+- HE-01: [AGENTS.md](../AGENTS.md) is a navigation map; [context loading](../core/harness/context-loading.md) defines mandatory bootstrap, conditional and reference reads. Governance documents are not unconditional production reads.
+- HE-02: [quality gates](../core/evaluation/quality-gates.md) require observable verification and truthful status; no relaxation of domain/rights/approval requirements.
+- HE-03: [execution trace](../core/harness/execution-trace.md) for complex, benchmark or materially blocked/diagnostic work; routine requests remain lightweight.
+- HE-04: [Harness maintenance](../core/harness/maintenance.md) supports event-driven or manual decay checks; no automated schedule, deletion of safety boundaries or unapproved canonical change.
+- Implementation choice: extend existing Phase 03 documentation in one fast-forward commit, add only two focused documents, retain English-first policy and original-language examples. No runtime, app, new phase, role, skill or permission change. No claim of measured token savings, quality gains or completed calibration.
