@@ -1,26 +1,30 @@
 # Content CR — Content Operating System
 
-Hệ thống hỗ trợ Content Creator đa dự án: nghiên cứu, phát triển ý tưởng, viết bài, thiết kế, video và xây dựng kênh. Mục tiêu là giảm công sức chỉnh sửa, giữ bản sắc và nâng cao chất lượng, không phải mô phỏng quy trình coding.
+A multi-project system for content creators: research, idea development, copywriting, visual design, video, and channel growth. Its purpose is to reduce revision effort, preserve brand identity, and improve output quality rather than imitate software development workflows.
 
-**Multi-project · Skill-first · Harness-driven · Feedback-driven.** Hoạt động độc lập với ứng dụng; app là lớp hỗ trợ tùy nhu cầu.
+**Multi-project · Skill-first · Harness-driven · Feedback-driven.** The system works without an application; an app is an optional supporting interface.
 
-## Bắt đầu
-- [AGENTS.md](AGENTS.md): entrypoint cho Agent.
-- [Kiến trúc nền tảng](docs/architecture.md): Core, Shared, Projects và Harness–Loop–Graph.
-- [Roadmap 6 Phase](docs/roadmap.md): trạng thái và bước tiếp theo.
-- [Decision Log](docs/decisions.md): quyết định đã chốt.
-- [Core](core/README.md): nguyên tắc và cơ chế chung.
-- [Shared](shared/README.md): thư viện tái sử dụng.
-- [Projects](projects/README.md): chọn đúng dự án trước khi thực hiện.
+## Getting started
+- [AGENTS.md](AGENTS.md): agent entrypoint and documentation language policy.
+- [Foundation architecture](docs/architecture.md): Core, Shared, Projects, and Harness–Loop–Graph.
+- [Six-phase roadmap](docs/roadmap.md): status and next steps.
+- [Decision Log](docs/decisions.md): approved decisions.
+- [Core](core/README.md): system-wide principles and mechanisms.
+- [Shared](shared/README.md): reusable capability library.
+- [Projects](projects/README.md): resolve the correct project before execution.
 
-## Hiện trạng
-Phase 00 — Foundation & Architecture: APPROVED; tài liệu nền tảng đã triển khai.
+## Current status
+Phase 00 — Foundation & Architecture: APPROVED; foundation documented.
 Phase 01 — Project & Brand Knowledge: APPROVED / DOCUMENTED; [calibration open](docs/phase-01.md).
 Phase 02 — Roles & Skill Library: APPROVED / BASELINE DOCUMENTED — [research & validation open](docs/phase-02.md).
 Phase 03 — [Content Engine & Calibration](docs/phase-03.md): APPROVED / DOCUMENTED — calibration OPEN.
 Phase 04 — [Channel Growth & Operations](docs/phase-04.md): APPROVED / DOCUMENTED — live research & operations OPEN.
 Phase 05 — [Application & Automation](docs/phase-05.md): APPROVED DIRECTION / OPTIONAL / DEFERRED.
-Dự án đầu tiên: [Hoàng Cầu](projects/hoang-cau/project.md), gồm hai brand. AUD-01 được bảo toàn trong phạm vi dự án. Knowledge, [Role Profiles](core/roles/README.md) và [Skill Library](shared/skills/README.md) baseline đã có; [Document-driven Engine](core/workflows/README.md) đã có; thực nghiệm, nghiên cứu sâu và vận hành thực tế tiếp tục cải thiện. Không cần ứng dụng để bắt đầu.
 
-## Bảo mật
-Repository hiện public. Chỉ lưu tài liệu được phép công khai. Không lưu hồ sơ bệnh nhân, ảnh/video chưa được phép, dữ liệu cá nhân, credentials, chiến lược nhạy cảm hoặc raw analytics. Thư mục project là phân tách logic, không phải ACL. Dữ liệu riêng cần kho kiểm soát truy cập; chưa chọn công cụ lưu trữ. Không đăng tải hoặc tự động hóa bên ngoài nếu chưa được cấp quyền.
+The first project is [Hoàng Cầu](projects/hoang-cau/project.md), with two brands. AUD-01 is preserved in project scope. Knowledge, [Role Profiles](core/roles/README.md), [Skill Library](shared/skills/README.md), and the [Document-driven Engine](core/workflows/README.md) have been documented as baselines; practical validation, deeper research, and live operations remain ongoing. No app is required to begin.
+
+## Language
+Agent-facing system documentation is maintained in English. Original-language brand names, vocabulary, quotations, and content examples are preserved as needed. Creator-facing outputs use the requested or appropriate brand/channel language. See [AGENTS.md](AGENTS.md) for the canonical policy.
+
+## Security
+The repository is public. Store only material authorized for public disclosure. Do not store patient records, unauthorized photos or videos, personal data, credentials, sensitive strategy, or raw analytics. Project folders provide logical separation, not access control. Private records require an access-controlled store; the storage solution is undecided. Do not publish or automate external actions without authorization.

@@ -52,3 +52,10 @@
 - APPROVED direction; implementation deferred. [Scope and decision criteria](phase-05.md).
 - Implementation choice: one fast-forward documentation commit on main; no runtime, platform/stack decision, new branch policy, app code, external publication or automated schedule. Preserve all 14 open findings and earlier calibration gaps.
 - Next: creator questions and real content use, improve iteratively.
+
+## DEC-008 — English-first documentation
+- Date: 2026-12-17
+- Status: APPROVED
+- Owner directive: use English for the repository because agents are its primary readers.
+- Canonical policy: [AGENTS.md](../AGENTS.md). All agent-facing instructions, system documentation, and explanatory knowledge use English. Preserve exact original-language brand names, vocabulary, quotations, source excerpts, examples, and content outputs where necessary.
+- Implementation: translate remaining Vietnamese instructional prose and brand descriptors without changing existing rules, status, permissions, or scope. Keep Vietnamese audience-facing copy and lexical evidence intact. No bilingual duplication, runtime change, or maturity promotion.

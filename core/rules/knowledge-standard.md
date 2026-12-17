@@ -25,3 +25,6 @@ Read project.md, select brand.md, then audience/editorial/visual/channel/referen
 
 ## Feedback and maintenance
 Correct current task first. Extract reusable lesson only if useful: original/revised difference, reason, scope, evidence and status. Local feedback stays local unless generalized with sufficient evidence and authorization. Promote to shared/core only after generalizability and rights checks. Distinguish explicit user preferences from agent inferences. Preserve history when changing approved guidance, update index/references and test transfer to another task. No need to burden creator with every internal record.
+
+## Language preservation
+Follow the canonical documentation language policy in [AGENTS.md](../../AGENTS.md). Describe knowledge and its applicability in English; retain exact original-language content examples, approved vocabulary, brand names, quotations and source excerpts when translation would erase meaning or fidelity. Do not translate audience-facing copy solely because the system documentation is English.

@@ -4,7 +4,7 @@
 - Status: APPROVED positioning baseline (DEC-003), not independent verification of service/credential claims.
 - Positioning: Professional, trustworthy and approachable obstetrics/gynecology clinic communication.
 - Objective: Explain health concerns, services and appropriate consultation; clear conversion when warranted.
-- Desired perception: chỉn chu, hiện đại, rõ ràng, chuyên nghiệp.
+- Desired perception: Polished, modern, clear, and professional.
 - Distinction: organization voice; service, education and announcements.
 - Facts requiring evidence before use: official titles, years, procedure counts, schedules, services, prices, equipment, outcomes and contact details. No numeric claims approved here.
 - [Audience](audience.md), [Editorial](editorial.md), [Visual](visual.md), [Facebook](channels/facebook.md), [References](references/README.md).
