@@ -6,9 +6,20 @@
 - Owner instruction: approve the initial audit direction and record it in Git before detailed discussion.
 - Scope: audit baseline, findings and roadmap for subsequent discussion.
 - Not approved: detailed channel strategy, pillar weights, role contracts, workflow gates, tools, scheduling, publishing permissions or clinical standards.
-- Next discussion: GOV-01 — Brand & Channel Profile.
+- Original next discussion: GOV-01 — Brand & Channel Profile (historical; superseded by DEC-002).
 
 ## Implementation notes
 - Initial repository was empty; initialize main with Markdown documentation. No branching model has been agreed for this project.
 - Repository is public. Audit version is sanitized and avoids private clinical, personal and business-sensitive records. Public-safe documentation only; access-controlled storage is undecided.
 - Package status is separate from proposed content lifecycle status. No automated execution is authorized by this commit.
+
+## DEC-002 — Multi-project Skill-first Foundation and six-phase roadmap
+- Date: 2026-12-17
+- Status: APPROVED
+- Owner instruction: keep shared/core capabilities common; isolate project-specific material in project folders; allow future projects without rebuilding; adopt the proposed architecture and concise roadmap.
+- Approved: Core/Shared/Projects; System/Project/Brand/Channel/Task scopes; Harness–Loop–Graph with separate Learning Loop; progressive context, scoped feedback/promotion, Skill-first, creator-first, app-optional, 12 core principles and six-phase roadmap.
+- Hoàng Cầu is the first project; AUD-01 and all 14 open findings move into its project folder. Earlier GOV/WF/RP package IDs are historical only.
+- Canonical: [architecture](architecture.md), [roadmap](roadmap.md), [core principles](../core/README.md).
+- Previous roadmap and original audit remain in Git history at [e14d591](https://github.com/dnk22/content-cr/tree/e14d591cc05716f359594667dd544fcd28400b1f).
+- Implementation choice: update main in one fast-forward commit; use lightweight directory indexes and project profile rather than empty scaffolding. No new branch policy, visibility change, automated schedule, detailed skills, live channel changes or app implementation.
+- Next: Phase 01 — Project & Brand Knowledge.

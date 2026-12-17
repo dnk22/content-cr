@@ -3,7 +3,7 @@
 - Version: 1.0
 - Status: APPROVED (audit baseline only)
 - Decision date: 2026-12-17
-- Next: GOV-01
+- Historical baseline: superseded roadmap identifiers are retained for traceability; current remediation targets are in findings.md.
 - Scope: Content & Channel Development for an obstetrics/gynecology clinic brand and a physician personal brand.
 
 ## 1. Evidence and limitations
@@ -59,7 +59,7 @@ Content types: educational, awareness, storytelling, authority, commercial, adve
 | WR-14 | Clear, verified schedules |
 | WR-15 | No exaggeration of qualifications, outcomes or competence |
 
-Repeated requests to shorten, rewrite, make the text more natural/professional, adjust hooks/endings and clarify advertising intent point to a missing style guide. GOV-04 should define per-channel examples, anti-patterns and review criteria. Never invent a patient encounter, quote, credential or clinical result.
+Repeated requests to shorten, rewrite, make the text more natural/professional, adjust hooks/endings and clarify advertising intent point to a missing style guide. Phase 01 (formerly GOV-04) should define per-channel examples, anti-patterns and review criteria. Never invent a patient encounter, quote, credential or clinical result.
 
 ## 5. Research
 Proposed research categories (not separate approved workflows): audience; competitor; trend; medical; content opportunity; performance. Research can yield idea candidates, format hypotheses, positioning insights or evidence, not necessarily a post. Keep date, source, method, limitations and actionable outputs. Reuse verified medical research across derived content where still applicable; refresh when needed.
@@ -67,7 +67,7 @@ Medical evidence: prioritize authoritative guidelines, professional bodies and s
 
 ## 6. Creative baseline (candidate rules)
 DR-01 professional modern healthcare; DR-02 clean and minimal; DR-03 blue/pastel blue/white commonly used; DR-04 readable typography; DR-05 clear text hierarchy; DR-06 consistent identity; DR-07 mobile-first; DR-08 authorized authentic imagery; DR-09 preserve identity/faces in enhancement; DR-10 preserve requested content during redesign; DR-11 context-appropriate logos and contact details; DR-12 match format dimensions.
-Observed historical dimensions: 940x788, 1080x1080, 1080x1350. Not universal standards. Establish per-format specifications in GOV-06. Creative Brief should cover hierarchy, text, image, dimensions, visual direction and edit restrictions. Reels should consider hook, script/voice-over, scene sequence, overlay, pacing and caption from the outset.
+Observed historical dimensions: 940x788, 1080x1080, 1080x1350. Not universal standards. Establish per-format specifications in Phase 01 (formerly GOV-06). Creative Brief should cover hierarchy, text, image, dimensions, visual direction and edit restrictions. Reels should consider hook, script/voice-over, scene sequence, overlay, pacing and caption from the outset.
 
 ## 7. Operations and measurement
 Proposed content lifecycle: IDEA → RESEARCHING → BRIEF_READY → APPROVED → IN_PRODUCTION → IN_REVIEW → READY_TO_PUBLISH → SCHEDULED → PUBLISHED → ANALYZED. Statuses and gates are provisional; simple announcements should use an appropriate short route. Distinguish approval of a brief from approval to publish. No publishing without explicit authorization and applicable review.
@@ -97,5 +97,5 @@ Reactive: owner submits idea/asset/request; proactive: research identifies oppor
 Human responsibilities: Content Owner and authorized clinical approver. Role != agent; one agent may cover multiple roles, while high-risk review requires suitable independence and human authorization. Role profile contract: identity, mission, responsibilities, inputs, outputs, required knowledge/skills, rules/restrictions, quality criteria, handoff, escalation, definition of done. Role IDs here are candidate identifiers, not workflow package IDs.
 
 ## 10. Findings and roadmap
-See [Findings Register](findings.md), [Roadmap](../roadmap.md) and [Decision Log](../decisions.md).
+See [Findings Register](findings.md), [Roadmap](../../../docs/roadmap.md) and [Decision Log](../../../docs/decisions.md).
 Qualitative maturity estimate from limited conversations (not validated metrics): brand direction, domain familiarity, ideation, copy and visuals 3/5; channel research and QA 2/5; bank, process standardization, role assignment and measurement 1/5. Do not treat these estimates as operational scores.

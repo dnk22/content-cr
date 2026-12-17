@@ -1,20 +1,22 @@
 # Content CR — Content Operating System
 
-Hệ thống quy chuẩn, nghiên cứu, phát triển ý tưởng, sản xuất và kiểm duyệt nội dung cho hai nhóm kênh: thương hiệu phòng khám sản phụ khoa và thương hiệu cá nhân bác sĩ.
+Hệ thống hỗ trợ Content Creator đa dự án: nghiên cứu, phát triển ý tưởng, viết bài, thiết kế, video và xây dựng kênh. Mục tiêu là giảm công sức chỉnh sửa, giữ bản sắc và nâng cao chất lượng, không phải mô phỏng quy trình coding.
 
-## Trạng thái
-- AUD-01: APPROVED — chủ dự án đồng ý ghi nhận baseline audit ngày 17/12/2026.
-- GOV-01: NEXT — thảo luận Brand & Channel Profile.
-- Các thiết kế workflow, role, taxonomy, tỷ trọng nội dung và quy chuẩn chi tiết chưa được phê duyệt; không coi đề xuất audit là yêu cầu vận hành đã chốt.
+**Multi-project · Skill-first · Harness-driven · Feedback-driven.** Hoạt động độc lập với ứng dụng; app là lớp hỗ trợ tùy nhu cầu.
 
-## Tài liệu
-- [AUD-01 — Current State Audit](docs/audit/AUD-01.md)
-- [Findings Register](docs/audit/findings.md)
-- [Roadmap](docs/roadmap.md)
-- [Decision Log](docs/decisions.md)
-- [AGENTS.md](AGENTS.md): hướng dẫn agent trong giai đoạn xây dựng hệ thống.
+## Bắt đầu
+- [AGENTS.md](AGENTS.md): entrypoint cho Agent.
+- [Kiến trúc nền tảng](docs/architecture.md): Core, Shared, Projects và Harness–Loop–Graph.
+- [Roadmap 6 Phase](docs/roadmap.md): trạng thái và bước tiếp theo.
+- [Decision Log](docs/decisions.md): quyết định đã chốt.
+- [Core](core/README.md): nguyên tắc và cơ chế chung.
+- [Shared](shared/README.md): thư viện tái sử dụng.
+- [Projects](projects/README.md): chọn đúng dự án trước khi thực hiện.
 
-## Phạm vi và bảo mật
-Repository công khai chỉ lưu tài liệu quy trình, mẫu và nội dung đã được phép công khai. Không lưu hồ sơ bệnh nhân, hình ảnh/video chưa có quyền công bố, dữ liệu cá nhân, thông tin truy cập, dữ liệu phân tích nội bộ hoặc thông tin kinh doanh nhạy cảm. Các tài liệu nội bộ cần lưu ở môi trường có kiểm soát truy cập.
+## Hiện trạng
+Phase 00 — Foundation & Architecture: APPROVED; tài liệu nền tảng đã triển khai.
+Phase 01 — Project & Brand Knowledge: NEXT.
+Dự án đầu tiên: [Hoàng Cầu](projects/hoang-cau/project.md), gồm hai brand. AUD-01 được bảo toàn trong phạm vi dự án. Chi tiết Skills, profile, rubrics và workflow chưa phải specification hoàn chỉnh.
 
-Mục tiêu: xây dựng hệ thống hỗ trợ cả luồng nhận yêu cầu từ Content Owner và luồng chủ động nghiên cứu, đề xuất ý tưởng; có kiểm duyệt chuyên môn, đảm bảo quyền riêng tư và phản hồi từ hiệu quả nội dung.
+## Bảo mật
+Repository hiện public. Chỉ lưu tài liệu được phép công khai. Không lưu hồ sơ bệnh nhân, ảnh/video chưa được phép, dữ liệu cá nhân, credentials, chiến lược nhạy cảm hoặc raw analytics. Thư mục project là phân tách logic, không phải ACL. Dữ liệu riêng cần kho kiểm soát truy cập; chưa chọn công cụ lưu trữ. Không đăng tải hoặc tự động hóa bên ngoài nếu chưa được cấp quyền.

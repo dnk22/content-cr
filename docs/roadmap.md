@@ -1,46 +1,33 @@
-# Content OS — Roadmap
+# Content OS — Six-phase roadmap
 
-Status: PROPOSED roadmap, accepted as discussion baseline only. Discuss, agree, record decisions, then implement each work package. Do not execute the proposed phases automatically.
+Approved roadmap (DEC-002, 2026-12-17). Replaces the previous 20-package discussion roadmap; AUD-01 remains historical project baseline. Phase status here is canonical. Approval of roadmap scope does not approve detailed future specifications or automatic execution.
 
-| Package | Deliverable | Status |
+| Phase | Scope | Status |
 |---|---|---|
-| AUD-01 | Current state audit and findings | APPROVED |
-| GOV-01 | Brand & Channel Profile (two channels) | NEXT |
-| GOV-02 | Audience Profile | PROPOSED |
-| GOV-03 | Content Taxonomy | PROPOSED |
-| GOV-04 | Editorial Standards | PROPOSED |
-| GOV-05 | Medical & Ethics Rules | PROPOSED |
-| GOV-06 | Visual Design Standards | PROPOSED |
-| RES-01 | Research Framework | PROPOSED |
-| IDE-01 | Idea Management | PROPOSED |
-| IDE-02 | Content Bank | PROPOSED |
-| WF-01 | Content Lifecycle | PROPOSED |
-| WF-02 | Copywriting Workflow | PROPOSED |
-| WF-03 | Visual Production Workflow | PROPOSED |
-| WF-04 | Video Production Workflow | PROPOSED |
-| QA-01 | Content Quality Assurance | PROPOSED |
-| RP-01 | Role Profile Architecture | PROPOSED |
-| RP-02 | Agent Orchestration | PROPOSED |
-| OPS-01 | Content Operations | PROPOSED |
-| ANA-01 | Analytics & Optimization | PROPOSED |
-| INT-01 | End-to-end Integration | PROPOSED |
+| 00 | Foundation & Architecture | APPROVED / DOCUMENTED |
+| 01 | Project & Brand Knowledge | NEXT |
+| 02 | Roles & Skill Library | PLANNED |
+| 03 | Content Engine & Calibration | PLANNED |
+| 04 | Channel Growth & Operations | PLANNED |
+| 05 | Application & Automation | OPTIONAL |
 
-## Discussion and acceptance
-For each package: define scope, review evidence, propose options and tradeoffs, identify open questions, obtain owner approval, record canonical specification and update roadmap/findings. Review dependencies and avoid unnecessary process overhead. Governance and safety controls must be established before production is delegated; risk-based review and short routes should be designed explicitly.
+## Phase 00 — Foundation & Architecture
+Multi-project Core/Shared/Projects, Skill-first, Harness–Loop–Graph, context inheritance/isolation, learning scope, repository structure. Outcome: agreed extensible foundation documented; no claim of implemented agent runtime.
 
-## Candidate documentation layout
-Directories to add when their work package is approved, not empty scaffolding:
-- governance/ — channel profiles, rules and standards
-- strategy/ — audience, taxonomy, channel strategy
-- research/ — research framework and permitted results
-- role-profiles/ — role contracts
-- workflows/ — execution protocols
-- skills/ — reusable capabilities
-- templates/ — briefs, scripts, reports
-- content-bank/ — permitted ideas and content metadata
-- assets/ — permitted asset metadata (not private media)
-- quality-assurance/ — review and acceptance criteria
-- analytics/ — public-safe methodology or approved aggregates
-- operations/ — operating procedures
+## Phase 01 — Project & Brand Knowledge
+Project/brand/channel profiles, audience, voice, vocabulary, editorial and visual knowledge, approved golden examples and anti-patterns; initialize Hoàng Cầu's two brand profiles. Establish relevant medical, ethics and privacy constraints before use. Outcome: agent understands each brand's style and constraints. Start real writing/design calibration early.
 
-Repository is public; private operational records, patient information, raw analytics and restricted assets belong outside this repository. Storage/tooling for those records is an open decision.
+## Phase 02 — Roles & Skill Library
+Role contracts and reusable skills: research/ideation, copywriting/editing, visual design and precise image editing, video, channel development and content review; include domain evidence methods, tool selection and references. Outcome: reusable methods can produce work with project context.
+
+## Phase 03 — Content Engine & Calibration
+Operational harness/context loading, intent router, lightweight task contracts, execution and learning loops, review/evaluation and risk-based approvals. Test prior writing, visual and idea tasks; compare first draft, revision count, repeated errors and preservation constraints. Outcome: usable Agent workflow with feedback learning. Verify reuse/isolation using a second project scenario after calibration; add complex graphs only when evidence warrants it.
+
+## Phase 04 — Channel Growth & Operations
+Audience/competitor/trend/opportunity research, channel strategy, independent taxonomy dimensions, pillars/series, idea/content bank, asset management, calendar and analytics/optimization. Outcome: proactive channel growth and evidence-driven operating rhythm. No fabricated analytics; publish only with authorization.
+
+## Phase 05 — Application & Automation (optional)
+Multi-project workspace, content/visual studio, research hub, brand/skill library, asset management, agent integration and publishing automation as needed. Outcome: application only if workflows and user needs justify it. No coding or platform lock-in required before then.
+
+## Working approach
+Discuss and agree at phase level; keep subtopics inside a phase rather than creating many tickets. Incremental practical experiments in Phases 01–02 are encouraged; no strict waterfall. Validate with real creator feedback and disclose limitations. Keep governance, human medical review where needed and rights/privacy controls before affected production/publication. Update canonical documents and decision log after substantive approval, and map project findings to phases without closing unresolved findings. Next: Phase 01, prioritize voice, vocabulary, visual taste and approved examples.
