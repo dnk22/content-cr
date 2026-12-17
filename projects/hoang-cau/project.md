@@ -1,18 +1,19 @@
-# Hoàng Cầu — Project Profile (initial)
-
+# Hoàng Cầu — Project Profile v1.0
 - Project ID: hoang-cau
-- Status: INITIALIZED; detailed Project & Brand Knowledge pending Phase 01.
-- Purpose: first project to calibrate Content OS on obstetrics/gynecology clinic communication and a physician personal brand.
-- Brands: clinic (Phòng khám Hoàng Cầu) and dr-nguyen-quang-bac (Bác sĩ Nguyễn Quảng Bắc). Facebook is the initial channel context; other channel profiles may be added when approved.
-- Inputs: creator ideas, reference material, authorized photos/video, research and service/event communication needs.
-- Current challenge: reduce editorial/visual rework, improve style and channel coherence without sacrificing factual accuracy, authenticity or creative freedom.
+- Status: APPROVED knowledge baseline (DEC-003); practical calibration pending.
+- Domain: obstetrics/gynecology and reproductive health.
+- Objective: brand building, channel development and appropriate clinic communication; reliable, authentic, accessible content.
+- Brands: [clinic](brands/clinic/brand.md) and [dr-nguyen-quang-bac](brands/dr-nguyen-quang-bac/brand.md). Initial platform Facebook; formats posts, photos, carousel, Reels/video.
+- Inputs: creator ideas, references, authorized media, research and service/event requests.
+- Challenge: reduce editorial/visual rework, improve consistency and channel coherence while preserving creativity and accuracy.
 
-## Local authority
-- [AUD-01 historical baseline](audit/AUD-01.md)
-- [Open findings](audit/findings.md)
-- [Roadmap](../../docs/roadmap.md)
-- [Core safeguards](../../core/README.md)
+## Knowledge index
+- [Project audience](knowledge/audience.md) (working hypotheses)
+- [Editorial baseline](knowledge/editorial-baseline.md)
+- [Visual baseline](knowledge/visual-baseline.md)
+- [Medical safeguards](../../shared/knowledge/medical/source-guidelines.md)
+- [Feedback/calibration](feedback/README.md)
+- [Historical audit](audit/AUD-01.md) and [findings](audit/findings.md)
+- [Roadmap](../../docs/roadmap.md), [core safeguards](../../core/README.md)
 
-Planned project-owned areas: brands/ (brand, audience, voice, vocabulary, visual, channels, examples), strategy/, knowledge/, research/, content/, assets/, feedback/, and custom skills/ only when necessary. Detailed positioning, vocabulary, examples, brand identity, audience targets, channel strategy and permissions still require Phase 01 discussion and validation. Do not treat preliminary audit percentages or candidate style rules as approved profiles.
-
-Reuse Core and Shared by reference. Medical evidence, clinical approval for high-risk claims, no invented experiences and rights/privacy are mandatory. Do not commit private patient information, raw analytics, restricted photos or sensitive business strategy to this public repository. The storage solution for private records is open.
+Select brand and channel before production; do not merge voices. Brand profiles link local editorial, visual, audience, channel and references. Verified operational facts/official identity assets, actual audience data, golden examples and practical calibration remain outstanding. No preliminary audit percentages approved. No private patient data, restricted photos, internal business strategy or raw analytics in public Git; authorized storage remains undecided. No live publication without authorization and appropriate review.

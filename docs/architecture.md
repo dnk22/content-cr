@@ -36,7 +36,7 @@ Task-local feedback chỉ sửa task. Channel/brand/project preferences được
 - [Core](../core/README.md): harness/, roles/, workflows/, evaluation/, learning/, rules/ khi có nội dung.
 - [Shared](../shared/README.md): skills/ (research, ideation, copywriting, visual, video, strategy, review, analytics), knowledge/ (domain/platform), templates/, tools/.
 - [Projects](../projects/README.md): mỗi project có project.md, brands/<brand>/, strategy/, knowledge/, research/, content/, assets/, feedback/, skills/ nếu cần.
-- Brand: brand.md, audience.md, voice.md, vocabulary.md, visual.md, channels/, examples/ khi có nội dung.
+- Brand: brand.md, audience.md, editorial.md (voice/tone/vocabulary/style), visual.md, channels/, references/ khi có nội dung; split only when useful. Knowledge records follow [Knowledge Standard](../core/rules/knowledge-standard.md).
 - docs/: architecture, roadmap, decisions; audit riêng ở project.
 - apps/: chỉ tạo khi app được chốt.
 Tạo thư mục khi có tài liệu thực; không tạo scaffold rỗng. Folder không phải ACL: public-safe Git only, dữ liệu restricted ở môi trường kiểm soát truy cập.

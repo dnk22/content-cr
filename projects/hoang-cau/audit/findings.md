@@ -22,3 +22,6 @@ Status: BASELINE APPROVED; remediation pending. Priority is provisional impact a
 Totals: 14 (3 Critical, 9 High, 2 Medium). All OPEN until remediation is reviewed and accepted. Never infer noncompliance from unavailable documentation.
 
 Current authority: [six-phase roadmap](../../../docs/roadmap.md). Historical package labels are traceability only. Phase 00 defines baseline safeguards; detailed domain controls and risk-based review must be in place before affected production or publication.
+
+## Phase 01 remediation progress (DEC-003)
+F-01, F-05 and F-07: initial channel/editorial/visual documentation added; calibration and verified assets pending. F-06 and F-14: baseline medical evidence/rights/privacy safeguards documented; detailed research/review/asset operations remain pending. See [project index](../project.md) and [Phase 01 acceptance](../../../docs/phase-01.md). No finding closed; all 14 remain OPEN.

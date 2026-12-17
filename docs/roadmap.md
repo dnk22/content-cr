@@ -5,8 +5,8 @@ Approved roadmap (DEC-002, 2026-12-17). Replaces the previous 20-package discuss
 | Phase | Scope | Status |
 |---|---|---|
 | 00 | Foundation & Architecture | APPROVED / DOCUMENTED |
-| 01 | Project & Brand Knowledge | NEXT |
-| 02 | Roles & Skill Library | PLANNED |
+| 01 | Project & Brand Knowledge | APPROVED / DOCUMENTED — calibration OPEN |
+| 02 | Roles & Skill Library | NEXT |
 | 03 | Content Engine & Calibration | PLANNED |
 | 04 | Channel Growth & Operations | PLANNED |
 | 05 | Application & Automation | OPTIONAL |
@@ -15,7 +15,7 @@ Approved roadmap (DEC-002, 2026-12-17). Replaces the previous 20-package discuss
 Multi-project Core/Shared/Projects, Skill-first, Harness–Loop–Graph, context inheritance/isolation, learning scope, repository structure. Outcome: agreed extensible foundation documented; no claim of implemented agent runtime.
 
 ## Phase 01 — Project & Brand Knowledge
-Project/brand/channel profiles, audience, voice, vocabulary, editorial and visual knowledge, approved golden examples and anti-patterns; initialize Hoàng Cầu's two brand profiles. Establish relevant medical, ethics and privacy constraints before use. Outcome: agent understands each brand's style and constraints. Start real writing/design calibration early.
+Project/brand/channel profiles, audience, voice, vocabulary, editorial and visual knowledge, approved golden examples and anti-patterns; initialize Hoàng Cầu's two brand profiles. Establish relevant medical, ethics and privacy constraints before use. Outcome: agent understands each brand's style and constraints. Start real writing/design calibration early. [Baseline acceptance and open calibration](phase-01.md); carry open samples and real-task validation into Phases 02–03.
 
 ## Phase 02 — Roles & Skill Library
 Role contracts and reusable skills: research/ideation, copywriting/editing, visual design and precise image editing, video, channel development and content review; include domain evidence methods, tool selection and references. Outcome: reusable methods can produce work with project context.
@@ -30,4 +30,4 @@ Audience/competitor/trend/opportunity research, channel strategy, independent ta
 Multi-project workspace, content/visual studio, research hub, brand/skill library, asset management, agent integration and publishing automation as needed. Outcome: application only if workflows and user needs justify it. No coding or platform lock-in required before then.
 
 ## Working approach
-Discuss and agree at phase level; keep subtopics inside a phase rather than creating many tickets. Incremental practical experiments in Phases 01–02 are encouraged; no strict waterfall. Validate with real creator feedback and disclose limitations. Keep governance, human medical review where needed and rights/privacy controls before affected production/publication. Update canonical documents and decision log after substantive approval, and map project findings to phases without closing unresolved findings. Next: Phase 01, prioritize voice, vocabulary, visual taste and approved examples.
+Discuss and agree at phase level; keep subtopics inside a phase rather than creating many tickets. Incremental practical experiments in Phases 01–02 are encouraged; no strict waterfall. Validate with real creator feedback and disclose limitations. Keep governance, human medical review where needed and rights/privacy controls before affected production/publication. Update canonical documents and decision log after substantive approval, and map project findings to phases without closing unresolved findings. Next: Phase 02, develop reusable Roles & Skills while continuing Phase 01 calibration.

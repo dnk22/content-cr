@@ -3,8 +3,9 @@
 ## Bootstrap
 1. Đọc [README](README.md), [Architecture](docs/architecture.md), [Core](core/README.md) và [Roadmap](docs/roadmap.md).
 2. Xác định project từ [Project Index](projects/README.md), rồi đọc project.md tương ứng; xác định brand, channel, mục tiêu và yêu cầu cụ thể.
-3. Đọc [Shared Index](shared/README.md) và chỉ nạp Skills, Knowledge, examples, workflow liên quan khi có thực. Không mặc định tài liệu dự kiến đã tồn tại hoặc được duyệt.
-4. Khi thay đổi quy chuẩn, kiểm tra [Decision Log](docs/decisions.md) và findings của project liên quan.
+3. Áp dụng [Knowledge Standard](core/rules/knowledge-standard.md), nạp profile/editorial/visual/channel/references đúng scope và mandatory domain safeguards.
+4. Đọc [Shared Index](shared/README.md) và chỉ nạp Skills, Knowledge, examples, workflow liên quan khi có thực. Không mặc định tài liệu dự kiến đã tồn tại hoặc được duyệt.
+5. Khi thay đổi quy chuẩn, kiểm tra [Decision Log](docs/decisions.md) và findings của project liên quan.
 
 ## Execution
 - Creator-first: giao tiếp tự nhiên; không bắt người dùng đi qua biểu mẫu hay nhiều gate không cần thiết.
@@ -18,4 +19,4 @@
 - Repository public: chỉ lưu public-safe material; phân tách thư mục không cấp quyền truy cập. Không đưa dữ liệu nhạy cảm lên Git, kể cả tạm thời.
 
 ## Current phase
-Phase 00 APPROVED; Phase 01 NEXT. Không coi các đề xuất lịch sử AUD-01 (GOV/WF/RP...) là roadmap hiện hành. Không tự triển khai các phase chưa chốt chi tiết. Không có lịch tự động, branching convention mới, hay runtime được phê duyệt. Khi cập nhật tài liệu: giữ một canonical source, ghi quyết định và đồng bộ roadmap/findings.
+Phase 00 APPROVED; Phase 01 APPROVED / DOCUMENTED (calibration OPEN; xem [acceptance](docs/phase-01.md)); Phase 02 NEXT. Không coi candidate examples là golden examples hoặc giả thuyết audience là dữ liệu đã xác minh. Không coi các đề xuất lịch sử AUD-01 (GOV/WF/RP...) là roadmap hiện hành. Không tự triển khai các phase chưa chốt chi tiết. Không có lịch tự động, branching convention mới, hay runtime được phê duyệt. Khi cập nhật tài liệu: giữ một canonical source, ghi quyết định và đồng bộ roadmap/findings.

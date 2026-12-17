@@ -1,0 +1,11 @@
+# Bác sĩ Nguyễn Quảng Bắc — Brand Profile
+- Brand ID: dr-nguyen-quang-bac
+- Project: [Hoàng Cầu](../../project.md)
+- Status: APPROVED positioning baseline (DEC-003), not independent verification of service/credential claims.
+- Positioning: Experienced, approachable physician personal-brand positioning; actual credentials require verification.
+- Objective: Build trust through medical education, verified professional perspectives and authentic stories.
+- Desired perception: điềm đạm, đời thường, chân thực, có chuyên môn.
+- Distinction: personal voice; not a duplicate clinic sales page; professional views and personal connection.
+- Facts requiring evidence before use: official titles, years, procedure counts, schedules, services, prices, equipment, outcomes and contact details. No numeric claims approved here.
+- [Audience](audience.md), [Editorial](editorial.md), [Visual](visual.md), [Facebook](channels/facebook.md), [References](references/README.md).
+- Domain safeguards: [medical evidence](../../../../shared/knowledge/medical/source-guidelines.md).

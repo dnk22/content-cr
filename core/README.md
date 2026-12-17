@@ -22,3 +22,6 @@ Privacy, authorization, intellectual property, authenticity and domain safety ca
 
 ## Planned modules
 harness/ (context/contracts/permissions), roles/, workflows/ (execution/routing), evaluation/, learning/, rules/. Create real documents during relevant phases, not placeholders or invented runtime features. No multi-agent or CI requirement for ordinary content work.
+
+## Knowledge governance
+[Knowledge Standard](rules/knowledge-standard.md) defines types, status, scope, evidence, references and feedback maintenance.

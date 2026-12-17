@@ -23,3 +23,12 @@
 - Previous roadmap and original audit remain in Git history at [e14d591](https://github.com/dnk22/content-cr/tree/e14d591cc05716f359594667dd544fcd28400b1f).
 - Implementation choice: update main in one fast-forward commit; use lightweight directory indexes and project profile rather than empty scaffolding. No new branch policy, visibility change, automated schedule, detailed skills, live channel changes or app implementation.
 - Next: Phase 01 — Project & Brand Knowledge.
+
+## DEC-003 — Phase 01 Knowledge Baseline
+- Status: APPROVED
+- Owner instruction: agree with all Phase 01 proposals, update Git and continue to Phase 02.
+- Approved: reusable knowledge types/statuses and scoped inheritance; lightweight templates; two brand positioning/voice/tone/vocabulary/visual/audience/channel baselines; reference library structure; shared image-editing contract; medical evidence and ethics baseline; feedback-driven calibration.
+- Canonical: [Knowledge Standard](../core/rules/knowledge-standard.md), [project](../projects/hoang-cau/project.md), [Phase 01 acceptance](phase-01.md).
+- Implementation choice: group project-common editorial/visual guidance once and link from both brands; keep brand-specific refinements local. Audience entries remain hypotheses; illustrative calibration text is not a golden example or verified clinical event. No official palette/font, credentials or analytics invented.
+- Phase 01 baseline documented; real examples and creator validation OPEN. No live posting or private asset ingestion. No unresolved findings closed by documentation alone.
+- Next: Phase 02 — Roles & Skill Library discussion.
