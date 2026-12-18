@@ -95,3 +95,11 @@
 - Canonical: [Skill Standard](../core/rules/skill-standard.md), [source and security review](../shared/skills/sources.md), [registry](../shared/skills/README.md), [benchmark](../shared/skills/benchmark.md).
 - Implementation: original, document-only methods from targeted pinned research; no imported third-party instructions, scripts, plugins, external publisher, account/profile collection or automatic persistence. Future external-source intake requires provenance, security and least-privilege review before activation or update. Static screening does not establish absence of vulnerabilities.
 - Golden Example learning follows existing project-specific promotion rules; no new examples, scores, measured uplift, creator-validated voice or runtime security test claimed. No repo visibility change or external publication authorization.
+
+## DEC-013 — Enhance before Extend / functional skill consolidation
+- Date: 2026-12-18
+- Status: APPROVED / DOCUMENTED; practical comparison OPEN.
+- Owner directive: build on existing functional skills; selectively extract useful methods from screened sources, no wholesale skill copies; reduce redundant activation/context before Golden Examples.
+- Scope: merge Vietnamese language methods into content-writing, editorial-refinement and content-review, and move explicit voice-calibration method into the existing learning loop. Remove the two standalone DEC-012 skill entries/files; preserve all useful methods, original source provenance, security intake, scope, authorization and mandatory gates. Current library returns to 11 skills across eight families; no L3/L4 promotion.
+- Canonical: [Skill Standard](../core/rules/skill-standard.md), [registry](../shared/skills/README.md), [learning loop](../core/learning/learning-loop.md), [benchmark](../shared/skills/benchmark.md). DEC-012 records the prior implementation and remains valid for provenance and security; its separate skill structure is superseded.
+- Implementation: prefer existing functional owner; focused optional references only where justified. No new external source acquisition, scripts, manifests, workflows, commands, brand knowledge or permissions. No Golden Examples received or learned, no actual timing or quality improvement claimed, no behavioral validation executed. Static document and reference checks are distinct from runtime evidence.
