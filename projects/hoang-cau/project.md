@@ -1,6 +1,6 @@
-# Hoàng Cầu — Project Profile v1.0
+# Hoàng Cầu — Project Profile v1.1
 - Project ID: hoang-cau
-- Status: APPROVED knowledge baseline (DEC-003); practical calibration pending.
+- Status: APPROVED knowledge baseline (DEC-003), enriched by historical backfill (DEC-011); practical calibration pending.
 - Domain: obstetrics/gynecology and reproductive health.
 - Objective: brand building, channel development and appropriate clinic communication; reliable, authentic, accessible content.
 - Brands: [clinic](brands/clinic/brand.md) and [dr-nguyen-quang-bac](brands/dr-nguyen-quang-bac/brand.md). Initial platform Facebook; formats posts, photos, carousel, Reels/video.
@@ -17,4 +17,4 @@
 - [Historical audit](audit/AUD-01.md) and [findings](audit/findings.md)
 - [Roadmap](../../docs/roadmap.md), [core safeguards](../../core/README.md)
 
-Select brand and channel before production; do not merge voices. Brand profiles link local editorial, visual, audience, channel and references. Verified operational facts/official identity assets, actual audience data, golden examples and practical calibration remain outstanding. No preliminary audit percentages approved. No private patient data, restricted photos, internal business strategy or raw analytics in public Git; authorized storage remains undecided. No live publication without authorization and appropriate review.
+Select brand and channel before production; do not merge voices. Brand profiles link local editorial, visual, audience, channel and references. The brand profiles contain individually verified public professional credentials and labeled candidate operating facts. Current operational facts/official identity assets, actual audience data, golden examples and practical calibration remain outstanding. No preliminary audit percentages approved. No private patient data, restricted photos, internal business strategy or raw analytics in public Git; authorized storage remains undecided. No live publication without authorization and appropriate review.

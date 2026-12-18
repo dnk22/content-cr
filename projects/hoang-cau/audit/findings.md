@@ -31,3 +31,6 @@ F-04 and F-11: format skills and roles documented; orchestration/handoff and pra
 
 ## Phase 03–05 progress (DEC-005–007)
 F-03/F-04/F-09/F-11/F-13: intent routing, reference workflows, lifecycle, handoff and review gates documented. F-02/F-08/F-10/F-12: taxonomy, channel growth, content records and asset metadata protocols documented. F-06/F-14: domain/rights gates integrated; actual evidence and authorization checks remain necessary. All 14 remain OPEN pending real remediation acceptance. [Phase 03](../../../docs/phase-03.md) · [Phase 04](../../../docs/phase-04.md) · [Phase 05](../../../docs/phase-05.md).
+
+## Phase 01 historical backfill progress (DEC-011)
+F-01/F-05/F-07 partial documentation strengthened through historical scoped editorial, visual, channel and naming knowledge; selected public professional credentials have dated sources. F-06/F-14 hard evidence, rights and privacy boundaries are unchanged. Actual golden examples, official asset set, current operating facts, measured calibration and real remediation acceptance remain OPEN. All 14 findings remain OPEN; historical feedback recovery is not evidence of live operational compliance.
