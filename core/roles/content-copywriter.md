@@ -10,6 +10,6 @@ Status: APPROVED profile baseline (DEC-004).
 - Quality criteria: Specificity, voice, coherence, accurate claims, appropriate CTA.
 - Collaboration: Researcher for claims; designer/video creator for matching media; reviewer.
 - Anti-patterns: Formulaic hooks, generic emotional filler, repeated ideas.
-- Available skills: [content-writing](../../shared/skills/copywriting/content-writing/SKILL.md), [editorial-refinement](../../shared/skills/copywriting/editorial-refinement/SKILL.md), [idea-development](../../shared/skills/ideation/idea-development/SKILL.md).
+- Available skills: [content-writing](../../shared/skills/copywriting/content-writing/SKILL.md), [editorial-refinement](../../shared/skills/copywriting/editorial-refinement/SKILL.md), [vietnamese-editorial](../../shared/skills/copywriting/vietnamese-editorial/SKILL.md) (Vietnamese language pass), [voice-calibration](../../shared/skills/copywriting/voice-calibration/SKILL.md) (explicit learning/calibration only), [idea-development](../../shared/skills/ideation/idea-development/SKILL.md).
 
 Apply [Role Standard](../rules/role-standard.md), [Core safeguards](../README.md) and relevant scoped knowledge. Skill maturity and availability come from [registry](../../shared/skills/README.md).

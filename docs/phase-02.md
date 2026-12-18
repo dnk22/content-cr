@@ -2,8 +2,8 @@
 Approved baseline (DEC-004). 02A documented; 02B initial library and source discovery documented, deeper professional research OPEN; 02C practical validation OPEN. Phase 03 design can proceed in parallel with open research and creator calibration.
 
 - [Role standard](../core/rules/role-standard.md), [9 profiles](../core/roles/README.md): 8 production roles + Skill Engineer.
-- [Skill standard](../core/rules/skill-standard.md), [registry](../shared/skills/README.md): 8 families, 11 initial skills; 9 L2 initial researched, 2 L1 defined; none validated.
-- [Source and acquisition register](../shared/skills/sources.md): original synthesis, source scope limitations; one external repository screened, no imports.
+- [Skill standard](../core/rules/skill-standard.md), [registry](../shared/skills/README.md): 8 families, initially 11 skills; current library 13 (11 L2 initial researched, 2 L1 defined); none validated (DEC-012).
+- [Source and acquisition register](../shared/skills/sources.md): original synthesis, source scope limitations; DEC-012 targeted review across five pinned external repositories; original synthesis only; no external imports.
 - [Benchmark protocol](../shared/skills/benchmark.md): controlled comparison and planned cases; no creator validation, measured uplift or native runtime test yet.
 
 | Acceptance | Status |
@@ -16,3 +16,5 @@ Approved baseline (DEC-004). 02A documented; 02B initial library and source disc
 | Critical domain-specific professional research, tool-specific fidelity tests | OPEN |
 
 Do not mark Phase 02 fully validated. Phase 01C remains open. All findings remain OPEN until actual remediation accepted. No CI, app, auto-publishing or runtime created. Phase 03 is next discussion, not automatically approved.
+
+DEC-012 adds Vietnamese editorial and voice calibration methods, improves content-writing, editorial-refinement and content-review, and makes external-skill security intake mandatory. [Source review](../shared/skills/sources.md) records screened scope and exclusions. B13–B15 and actual creator Golden Examples remain pending; static document checks are not behavioral prompt-injection testing or efficacy validation.

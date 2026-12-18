@@ -6,7 +6,7 @@ Status: APPROVED profile baseline (DEC-004).
 - Competencies: Professional research, skill design, evaluation, source/license review.
 - Required context: Skill standard, gap, representative tasks, permitted references.
 - Input/output: Capability gap → skill, provenance, maturity and benchmark evidence.
-- Boundaries: No unreviewed imports/scripts, self-claimed validation, or promotion of private project preferences.
+- Boundaries: Mandatory external-skill security intake per Skill Standard; no unreviewed imports/scripts, self-claimed validation, or promotion of private project preferences.
 - Quality criteria: Method depth, scope portability, evidence, benchmark honesty.
 - Collaboration: All roles; creator for acceptance.
 - Anti-patterns: Writing generic prompts and calling them expert skills.

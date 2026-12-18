@@ -86,3 +86,12 @@
 - Canonical: [project v1.1](../projects/hoang-cau/project.md), [historical evidence summary](../projects/hoang-cau/feedback/README.md), [Phase 01](phase-01.md).
 - Implementation: grouped scoped knowledge in existing documents (English explanatory prose, Vietnamese exact brand/lexical examples), no new runtime, workflow/skill, duplicated global style guide, raw transcript, patient detail, unauthorized asset, private strategy or personal contact data. Retain natural flexibility for one-off size/length/offer requests; infer no final approval from silence. Unverified facts must not appear as approved facts.
 - Evidence limitation: retrieved historical excerpts/summaries, not a comprehensive conversation archive; public source checks support specific dated professional facts only. Visibility is still public; keep public-safe Git constraints. No authorization to publish, no verified current schedule/experience counts/official asset kit, no actual benchmark or accepted golden output. Existing calibration and all audit findings remain open.
+
+## DEC-012 — Secure Vietnamese editorial and voice calibration
+- Date: 2026-12-18
+- Status: APPROVED / DOCUMENTED; practical calibration and adversarial runtime validation OPEN.
+- Owner approved proposed integration and requested prompt-injection/backdoor screening before adding skills; Golden Examples will be provided by the creator.
+- Scope: add shared vietnamese-editorial and voice-calibration, improve content-writing, editorial-refinement and content-review; keep Vietnamese writing automatic when relevant, calibration conditional, natural language and existing commands unchanged.
+- Canonical: [Skill Standard](../core/rules/skill-standard.md), [source and security review](../shared/skills/sources.md), [registry](../shared/skills/README.md), [benchmark](../shared/skills/benchmark.md).
+- Implementation: original, document-only methods from targeted pinned research; no imported third-party instructions, scripts, plugins, external publisher, account/profile collection or automatic persistence. Future external-source intake requires provenance, security and least-privilege review before activation or update. Static screening does not establish absence of vulnerabilities.
+- Golden Example learning follows existing project-specific promotion rules; no new examples, scores, measured uplift, creator-validated voice or runtime security test claimed. No repo visibility change or external publication authorization.
