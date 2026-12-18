@@ -69,3 +69,11 @@
 - HE-03: [execution trace](../core/harness/execution-trace.md) for complex, benchmark or materially blocked/diagnostic work; routine requests remain lightweight.
 - HE-04: [Harness maintenance](../core/harness/maintenance.md) supports event-driven or manual decay checks; no automated schedule, deletion of safety boundaries or unapproved canonical change.
 - Implementation choice: extend existing Phase 03 documentation in one fast-forward commit, add only two focused documents, retain English-first policy and original-language examples. No runtime, app, new phase, role, skill or permission change. No claim of measured token savings, quality gains or completed calibration.
+
+## DEC-010 — Optional Quick Commands
+- Date: 2026-12-18
+- Status: APPROVED
+- Owner directive: retain natural-language requests by default, add optional @-prefixed shortcuts, and update Git.
+- Approved: [Quick Commands](../core/harness/quick-commands.md) as the single canonical command registry within Phase 03; twelve shortcuts including help, mapped onto existing intents, workflows or learning/reference guidance. Support compound requests and normal context inference without requiring structured inputs.
+- Implementation choice: recognize explicit instruction-position tokens case-insensitively; treat quoted text, mentions and reference material as data; use natural-language deliverable and existing scope/gate rules. Add conditional pointers with no extra mandatory production read for ordinary natural-language requests. No new workflow, parser, app, skill, role, branch policy, authority, automatic persistence, posting or schedule.
+- Documentation baseline only. Real-task parity and creator effort/quality comparison remain OPEN for Phase 03 calibration. Repository visibility is not changed by this documentation commit.

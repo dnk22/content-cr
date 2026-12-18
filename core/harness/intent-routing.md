@@ -1,5 +1,5 @@
 # Intent routing and execution profiles
-Approved baseline DEC-005. Select by requested deliverable, not a keyword alone. Use [role registry](../roles/README.md) and [skill registry](../../shared/skills/README.md). Routes are composable, not mandatory chains.
+Approved baseline DEC-005. Select by requested deliverable, not a keyword alone. Use [role registry](../roles/README.md) and [skill registry](../../shared/skills/README.md). Routes are composable, not mandatory chains. Natural language remains the default; optional [Quick Commands](quick-commands.md) (DEC-010) map to the same intents and routes, not separate workflows or execution profiles.
 | Intent | Default route |
 |---|---|
 | DISCOVER | WF-01 idea discovery |

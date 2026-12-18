@@ -5,13 +5,13 @@ Multi-project, skill-first content creation. Serve the creator, not the process.
 ## Mandatory bootstrap
 1. Resolve and pin the current repository revision when accessible.
 2. Read [Core boundaries](core/README.md), [Context loading](core/harness/context-loading.md), and the [Engine entrypoint](core/workflows/README.md).
-3. Resolve scope and intent before loading conditional context. Follow the route below; do not load the entire repository.
+3. Resolve scope and intent before loading conditional context. Natural language is the default; for an explicitly invoked `@command` (including `@help`), load [Quick Commands](core/harness/quick-commands.md) as conditional context. Follow the route below; do not load the entire repository.
 
 ## Navigation
 | Need | Canonical entrypoint |
 |---|---|
 | Project / brand / channel | [Project registry](projects/README.md) |
-| Intent / execution profile | [Router](core/harness/intent-routing.md) |
+| Intent / execution profile | [Router](core/harness/intent-routing.md), [Quick Commands](core/harness/quick-commands.md) |
 | Task scope / locks | [Task contract](core/harness/task-contract.md) |
 | Roles / skills | [Role registry](core/roles/README.md), [Skill registry](shared/skills/README.md) |
 | Knowledge | [Knowledge Standard](core/rules/knowledge-standard.md) |

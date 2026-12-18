@@ -7,3 +7,6 @@ Acceptance: context/routing, scope contract, execution/review, feedback and cont
 
 ## Harness refinement (DEC-009)
 HE-01 pointer-first bootstrap, HE-02 evidence-based verification, HE-03 conditional execution trace, HE-04 decay check: DOCUMENTED. See [architecture](architecture.md) and [context loading](../core/harness/context-loading.md). Static link/routing checks are not a live-agent benchmark. Practical quality, context consumption, execution trace usefulness and decay comparison remain OPEN; no calibration item closed.
+
+## Quick Commands (DEC-010)
+[Command registry and interpretation](../core/harness/quick-commands.md): APPROVED / DOCUMENTED. Optional shorthand into existing router; natural language remains the default. Static documentation/routing/link checks do not establish live-agent accuracy or creator convenience. Practical command/natural-language parity, compound requests, scope isolation, locked edits and required gates remain OPEN for existing calibration; no new phase or runtime.

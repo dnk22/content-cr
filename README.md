@@ -6,6 +6,7 @@ A multi-project system for content creators: research, idea development, copywri
 
 ## Getting started
 - [AGENTS.md](AGENTS.md): agent entrypoint and documentation language policy.
+- [Quick Commands](core/harness/quick-commands.md): optional shorthand; ordinary natural-language requests remain the default.
 - [Foundation architecture](docs/architecture.md): Core, Shared, Projects, and Harness–Loop–Graph.
 - [Six-phase roadmap](docs/roadmap.md): status and next steps.
 - [Decision Log](docs/decisions.md): approved decisions.
