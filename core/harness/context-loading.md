@@ -11,6 +11,17 @@ Approved baseline DEC-005; pointer-first refinement DEC-009. This document is ca
 
 Levels describe context categories, not a rigid sequence. Mandatory evidence, domain safety, rights and constraints are required at any level when applicable; neither task size nor routing can waive them. Read the [quality gates](../evaluation/quality-gates.md) before production/review of an artifact. A context switch invalidates prior project-specific preferences and asset assumptions. Never borrow another brand's voice without request. Shared skills supply methods, not brand defaults.
 
+## Context Receipt (DEC-014)
+For each new substantive project task in any project chat (including natural-language or command requests, research, idea discovery, creation, revision, review, strategy and system maintenance), emit one short creator-facing confirmation **after the bootstrap, scope and initial applicable method reads, before substantive research, production or editing**. Loading Git and other required context is the preflight, not the substantive task. On surfaces that support progress messages, use a concise progress message; where no pre-work message can be delivered (for example, a scheduled result), put the receipt at the beginning of the delivered report and do not claim it was sent earlier. Do not add a separate artifact or record.
+- State actual Content OS access/loading status, resolved project/brand (or explicitly scoped external brand), and selected workflow/skill or method, as relevant. Identify unresolved scope or partial context honestly. Keep it to one compact line or minimal equivalent, in the creator's language. No SHA/commit ID, file-path inventory, decorative badge, long explanation or technical report by default. Keep the actual pinned revision internally and in a trace only when required or requested.
+- A success receipt requires actual reads or verified reuse of the same pinned revision for the same scope; never emit it from memory, an intended tool call, a retrieved snippet alone or a later read. If Git or required context is inaccessible, say so before proceeding; describe the available current supplied context, use a safe limited route if sufficient and ask for essential missing items if not. Do not pretend the latest rules or skill were loaded. Mandatory evidence, domain, rights and format gates still apply.
+- On a materially new task, resolve the current revision and applicable context. On a continuation within a verified unchanged task/scope, reuse context and avoid repeating the receipt; update it briefly if the scope, method or access status materially changes. No receipt for unrelated casual conversation. A task for an external brand uses its supplied/verified identity and shared methods, not an assumed project's visual or editorial defaults. Ask only if scope materially affects correctness.
+- This is a visibility check, not a substitute for [execution trace](execution-trace.md), actual tool evidence, or artifact verification. Do not claim prior reads based on a receipt alone when auditing another conversation. No automatic Git write, logging, additional skill activation or model/agent required.
+
+Illustrative (not evidence of an executed task):
+- “Đã tải Content OS · Thiết kế (WF-04) · visual-design · Hoàng Cầu.”
+- “Chưa truy cập được Content OS · dùng thông tin bạn vừa cung cấp để tạo bản nháp; chưa xác minh quy chuẩn thương hiệu.”
+
 ## Routing examples (illustrative, not execution evidence)
 | Request | Load after L0 |
 |---|---|

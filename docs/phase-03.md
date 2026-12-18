@@ -10,3 +10,6 @@ HE-01 pointer-first bootstrap, HE-02 evidence-based verification, HE-03 conditio
 
 ## Quick Commands (DEC-010)
 [Command registry and interpretation](../core/harness/quick-commands.md): APPROVED / DOCUMENTED. Optional shorthand into existing router; natural language remains the default. Static documentation/routing/link checks do not establish live-agent accuracy or creator convenience. Practical command/natural-language parity, compound requests, scope isolation, locked edits and required gates remain OPEN for existing calibration; no new phase or runtime.
+
+## Context Receipt (DEC-014)
+Approved, documented lightweight preflight visibility for substantive project tasks, without showing Git commit IDs by default. Canonical: [context loading](../core/harness/context-loading.md#context-receipt-dec-014). Existing HE-01/03 responsibilities remain: pin the actual revision, load only applicable context, disclose inaccessible or incomplete context and use full trace only when triggered. Practical cross-chat compliance, successful and failed Git access, scope switches, continuation/reuse, and schedules without pre-work progress messages remain OPEN; documentation is not enforcement or proof of prior execution.

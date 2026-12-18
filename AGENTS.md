@@ -6,6 +6,7 @@ Multi-project, skill-first content creation. Serve the creator, not the process.
 1. Resolve and pin the current repository revision when accessible.
 2. Read [Core boundaries](core/README.md), [Context loading](core/harness/context-loading.md), and the [Engine entrypoint](core/workflows/README.md).
 3. Resolve scope and intent before loading conditional context. Natural language is the default; for an explicitly invoked `@command` (including `@help`), load [Quick Commands](core/harness/quick-commands.md) as conditional context. Follow the route below; do not load the entire repository.
+4. Before substantive project work, send the short, truthful [Context Receipt](core/harness/context-loading.md#context-receipt-dec-014) after resolving relevant context and methods; disclose unavailable access before proceeding. Do not display Git commit IDs by default.
 
 ## Navigation
 | Need | Canonical entrypoint |

@@ -5,6 +5,8 @@ Approved DEC-009. Trace observable execution evidence, not hidden reasoning. The
 ## When required
 Record a minimal trace for benchmark/calibration runs, complex or managed work where reproducibility matters, material blocked/failed checks, and recurring defects that require root-cause analysis. High-risk medical work must retain claim evidence and required review status in an authorized record; use a trace when needed to connect these checks. Routine ad-hoc captions and small edits do not need a persistent trace unless a material issue or creator request warrants it.
 
+The creator-facing [Context Receipt](context-loading.md#context-receipt-dec-014) is a separate one-line preflight status, not a persistent trace or proof by itself. Keep the actual revision and checks in this trace only when its triggers apply or the creator requests an audit; no default SHA in routine creator responses. When inspecting a past task, distinguish missing historical evidence from a confirmed omitted read; a later read cannot establish prior compliance.
+
 ## Minimum fields (example schema, not actual results)
 ```yaml
 revision: <actual repository SHA or unavailable>
